@@ -35,7 +35,6 @@ Default operation is replace, per 1003.2
 - 代表一段时间范围内 比如8点到12点之间，每小时的20分钟执行一次脚本 20 8-12 * * * /rbq.sh
 /n 每隔n个单位的时间  比如 每隔50分钟执行一次 */50 * * * * /rbq.sh
 
-
 3. crontab -e 编辑的配置文件会默认存在/car/spool/cron
 例：
 [root@localhost cron]# pwd
@@ -45,6 +44,7 @@ Default operation is replace, per 1003.2
 total 4.0K
 -rw------- 1 root root 20 Nov  6 09:07 root
 当前看到是root账号下生成的crontab 任务。
+
 
 
 
