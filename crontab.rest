@@ -39,7 +39,7 @@ Default operation is replace, per 1003.2
 例：
 [root@localhost cron]# pwd
 /var/spool/cron
-[root@localhost cron]#_
+[root@localhost cron]#
 [root@localhost cron]# ll -h
 total 4.0K
 -rw------- 1 root root 20 Nov  6 09:07 root
